@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(180deg, #f6fff7 0%, #eef8f3 100%);
+  color: #234b3a;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* Opening screen */
+.opening {
+  position: fixed;
+  inset: 0;
+  background: url("images/couple.png") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  background-blend-mode: overlay;
+  background-color: rgba(245, 255, 250, 0.6);
+}
+
+.cover {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 34px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(15, 45, 30, 0.12);
+  animation: fadeIn 1s ease;
+  max-width: 420px;
+}
+
+.cover h1 {
+  color: #2b5e46;
+  font-size: 2em;
+  margin: 6px 0 6px;
+  letter-spacing: 0.4px;
+}
+
+#open-btn {
+  margin-top: 18px;
+  background: linear-gradient(90deg,#8dbf9a,#6aa77f);
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 28px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s;
+  box-shadow: 0 6px 18px rgba(80,120,90,0.12);
+}
+
+#open-btn:active { transform: translateY(1px); box-shadow: 0 4px 12px rgba(80,120,90,0.08); }
+
+/* Main content */
+.content {
+  display: none;
+  position: relative;
+  z-index: 1;
+  padding-bottom: 80px;
+}
+
+.hero img {
+  width: 260px;
+  max-width: 70%;
+  border-radius: 24px;
+  margin-top: 28px;
+  box-shadow: 0 10px 30px rgba(20,60,40,0.12);
+}
+
+.hero h2 {
+  font-size: 2em;
+  margin: 14px 0 6px;
+  color: #2b5e46;
+  font-weight: 600;
+}
+
+.section {
+  padding: 22px;
+  max-width: 680px;
+  margin: 18px auto;
+  color: #2f4f3d;
+  background: rgba(255,255,255,0.6);
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(20,40,30,0.04);
+}
+
+.footer {
+  padding: 26px;
+  font-style: italic;
+  color: #3a5d49;
+}
+
+/* Canvas flowers */
+#flowers {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.99); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
